@@ -27,7 +27,7 @@ Previously, I was a **Senior Analyst in the BI & Analytics Center of Excellence*
 
 - **Microsoft Fabric modernization.** Led the technical migration to a Bronze/Silver/Gold lakehouse using Dataflows Gen2 and notebooks. Documented deployment and governance practices for the BI team.
 - **Rental market planning.** Built a state-level market potential study for car rental and fleet outsourcing. Presented the findings to commercial leadership to inform regional priorities.
-- **Salesforce visit planning.** Set up a monthly quality audit covering more than 5,000 visits across 13 regions and built a Python tool to generate monthly visit plans.
+- **Salesforce visit planning.** Set up a monthly quality audit covering more than 5,000 visits across 13 regions and designed a Python tool, built with AI assistance, to generate monthly visit plans.
 
 ---
 
@@ -44,25 +44,8 @@ Previously, I was a **Senior Analyst in the BI & Analytics Center of Excellence*
 
 ## 📂 Selected Projects
 
-- **[Analytics Portfolio](https://github.com/wfcs/portfolio)** — Explore interactive Power BI dashboards in a bilingual portfolio.
+- **[Analytics Portfolio](https://wfcs.github.io/portfolio/)** — Explore interactive Power BI dashboards in a bilingual portfolio. ([source code](https://github.com/wfcs/portfolio))
 - **[dPeriodos](https://github.com/wfcs/dPeriodos)** — A reusable Power Query script for relative reporting periods, from current week to rolling months.
-
----
-
-## 📊 GitHub Stats
-
-> _Stats may be temporarily unavailable due to external service issues._
-
-<div align="center">
-  <img 
-    src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=wfcs&show_icons=true&theme=dark&count_private=true" 
-    height="160"
-  />
-  <img 
-    src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=wfcs&layout=compact&theme=dark" 
-    height="160"
-  />
-</div>
 
 ---
 
@@ -78,18 +61,16 @@ Experience across **logistics, fleet management, forestry operations, and analyt
 
 ---
 
-## 🎓 Education & Certifications
+## 🎓 Education & Courses
 
 - **Postgraduate Degree** – Analytics & Business Intelligence (PUC Minas)
 - **Bachelor’s Degree** – Supply Chain & Logistics
 - **Technical Degree** – Electronics
-- Power BI Advanced
-- UX Research & Data Visualization
-- Figma (UX/UI Foundations)
+- **Courses** – Power BI Advanced, UX Research & Data Visualization, Figma (UX/UI Foundations)
 
 ---
 
 ## 📫 Let’s Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wfcs93/)
-[![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:felipeatalaia.s7@gmail.com)
+[![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:felipesilva@fluxbi.com.br)
