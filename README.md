@@ -1,47 +1,33 @@
 # 👋 Hi, I'm Felipe
 
-Senior BI Analyst with strong experience in **Business Intelligence, Data Modeling, and Analytics Engineering foundations**.  
-Focused on building **scalable, governed, and high-performance analytical solutions** using the Microsoft ecosystem.
+**Analytics Engineer · Senior BI · Fleet & Commercial Analytics**
+
+I started out monitoring trucks on the road. Today, I build the data models and analyses that help fleet and commercial leaders decide where to grow.
 
 ---
 
 ## 🎯 About Me
 
-I currently work as a **Senior Business Intelligence Analyst** at **Unidas Frotas**, acting within a **Center of Excellence (CoE)** context.
+I work at **Unidas** as a **RAC Product Planning Specialist**, connecting internal data, Salesforce, and market research to guide car rental planning and regional priorities.
 
-My work spans the full analytical lifecycle:
-- Data ingestion and integration  
-- Dimensional modeling  
-- Performance-oriented semantic models  
-- Advanced analytics and business insights  
-
-I’m actively evolving toward an **Analytics Engineer** role, with a strong focus on:
-- **Modern Data Architecture**
-- **Microsoft Fabric / Lakehouse**
-- **Governance, quality, and automation**
+Previously, I was a **Senior Analyst in the BI & Analytics Center of Excellence**, where I led the technical migration to Microsoft Fabric and worked on semantic modeling, data quality, and governance.
 
 ---
 
 ## 🧠 Core Expertise
 
-- **Dimensional Modeling** (Star Schema, Facts & Dimensions)
-- **Advanced DAX** (performance and semantic design)
-- **SQL Server & SQL Analytics**
-- **Power BI (Enterprise-grade solutions)**
-- **Data Governance & Documentation**
-- **Operational & Financial Analytics**
-- **Cross-functional BI leadership**
+- **Analytics engineering:** Microsoft Fabric, Lakehouse, Dataflows Gen2, notebooks, and Medallion architecture
+- **Semantic modeling:** star schemas, Power BI, DAX, Power Query (M), and row-level security
+- **Data quality and governance:** documented business rules, reconciliation, and semantic model audits
+- **Commercial and operational analytics:** fleet, telemetry, logistics, market potential, and Salesforce
 
 ---
 
-## 🏗️ What I Work With
+## 🏗️ Selected Work
 
-- Designing and maintaining **analytical data models**
-- Automating **end-to-end BI pipelines**
-- Delivering **strategic and operational dashboards**
-- Supporting executives and business teams with **data-driven decisions**
-- Leading BI initiatives from **scope definition to delivery**
-- Participating in **platform modernization** toward Microsoft Fabric
+- **Microsoft Fabric modernization.** Led the technical migration to a Bronze/Silver/Gold lakehouse using Dataflows Gen2 and notebooks. Documented deployment and governance practices for the BI team.
+- **Rental market planning.** Built a state-level market potential study for car rental and fleet outsourcing. Presented the findings to commercial leadership to inform regional priorities.
+- **Salesforce visit planning.** Set up a monthly quality audit covering more than 5,000 visits across 13 regions and built a Python tool to generate monthly visit plans.
 
 ---
 
@@ -53,6 +39,13 @@ I’m actively evolving toward an **Analytics Engineer** role, with a strong foc
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+
+---
+
+## 📂 Selected Projects
+
+- **[Analytics Portfolio](https://github.com/wfcs/portfolio)** — Explore interactive Power BI dashboards in a bilingual portfolio.
+- **[dPeriodos](https://github.com/wfcs/dPeriodos)** — A reusable Power Query script for relative reporting periods, from current week to rolling months.
 
 ---
 
@@ -100,7 +93,3 @@ Experience across **logistics, fleet management, forestry operations, and analyt
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wfcs93/)
 [![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:felipeatalaia.s7@gmail.com)
-
----
-
-> _Turning data into reliable, governed, and scalable decision-making systems._
